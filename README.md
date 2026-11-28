@@ -37,7 +37,7 @@ Provides a high-level overview of ride booking performance.
 - Daily Booking Trends
 - Date Range Slicer
 
-![Overall Dashboard](Images/overall.png)
+![Overall Dashboard](images/overall.png)
 
 ---
 
@@ -59,7 +59,7 @@ Analyzes booking performance and ride distance across different vehicle categori
 - Average Distance Travelled
 - Total Distance Travelled
 
-![Vehicle Type Dashboard](Images/vehicle_type.png)
+![Vehicle Type Dashboard](images/vehiche_type.png)
 
 ---
 
@@ -79,7 +79,7 @@ Provides insights into revenue generation and payment methods.
 - Debit Card
 - Other / Unspecified
 
-![Revenue Dashboard](Images/revenue.png)
+![Revenue Dashboard](images/Revenue.png)
 
 ---
 
@@ -94,7 +94,7 @@ Analyzes ride cancellation patterns and cancellation reasons.
 - Cancellation Reasons by Customers
 - Cancellation Reasons by Drivers
 
-![Cancellation Dashboard](Images/cancellation.png)
+![Cancellation Dashboard](images/Cancellation.png)
 
 ---
 
@@ -112,7 +112,7 @@ Evaluates customer ratings across different vehicle categories.
 
 This dashboard helps compare customer satisfaction and rating patterns across vehicle types.
 
-![Ratings Dashboard](Images/ratings.png)
+![Ratings Dashboard](images/Ratings.png)
 
 ---
 
